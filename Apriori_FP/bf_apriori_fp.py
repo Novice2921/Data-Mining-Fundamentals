@@ -138,7 +138,6 @@ def initiator (csv_file, support_requirement, confidence_requirement):
     apriori_fptree_algorithm(total_transactions, support_requirement, confidence_requirement)
 
 #Taking Input from user in terms of numbers
-print("Welcome to CS 634 Midterm Project!")
 print("These are the types of databases that have transactions, and can be mined for rules:")
 print("1. Amazon")
 print("2. Best Buy")
